@@ -1,21 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
-<title id="title">MONRHIA crescent moon and crown monogram</title>
-<desc id="desc">A refined lavender crescent moon frames an intertwined M and R, with a small blue crown above the monogram.</desc>
-<defs>
-  <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5d8ff"/><stop offset="1" stop-color="#b89be9"/></linearGradient>
-  <linearGradient id="letters" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4edff"/><stop offset=".55" stop-color="#cbb8f4"/><stop offset="1" stop-color="#91b6ee"/></linearGradient>
-  <linearGradient id="crown" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c6ddff"/><stop offset="1" stop-color="#91b6ee"/></linearGradient>
-  <radialGradient id="halo"><stop offset="0" stop-color="#bca8eb" stop-opacity=".16"/><stop offset="1" stop-color="#bca8eb" stop-opacity="0"/></radialGradient>
-</defs>
-<circle cx="90" cy="90" r="82" fill="url(#halo)"/>
-<circle cx="90" cy="90" r="77" fill="none" stroke="url(#letters)" stroke-opacity=".22" stroke-width="1"/>
-<!-- Crescent moon -->
-<path d="M55 25C25 42 14 77 25 108C36 139 68 157 99 150C68 146 45 123 40 94C35 65 46 40 70 25C65 24 60 24 55 25Z" fill="url(#moon)"/>
-<!-- Crown -->
-<path d="M66 54L72 35L88 47L103 35L110 54L66 54Z" fill="url(#crown)" fill-opacity=".95"/>
-<path d="M66 58H110L106 64H70L66 58Z" fill="url(#crown)"/>
-<circle cx="72" cy="34" r="3" fill="#e9e2ff"/><circle cx="88" cy="46" r="3" fill="#e9e2ff"/><circle cx="103" cy="34" r="3" fill="#e9e2ff"/>
-<!-- Intertwined M and R -->
-<path d="M43 132V72L76 112L109 72V132M109 72H124C144 72 144 101 124 101H109L143 132" fill="none" stroke="url(#letters)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M28 90H22M158 90H152" stroke="url(#letters)" stroke-opacity=".35" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">MONRHIA — crowned crescent emblem</title><desc id="desc">A filled deep-purple circular medallion with a luminous silver crescent moon, ornate crown, intertwined MR monogram and celestial details.</desc>
+<defs><radialGradient id="bg" cx="34%" cy="24%" r="78%"><stop stop-color="#594475"/><stop offset=".42" stop-color="#281d3b"/><stop offset="1" stop-color="#100c1b"/></radialGradient><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".38" stop-color="#d9d0e8"/><stop offset=".72" stop-color="#a99bbf"/><stop offset="1" stop-color="#f8f2ff"/></linearGradient><linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2d4ff"/><stop offset=".5" stop-color="#ad91dc"/><stop offset="1" stop-color="#71578f"/></linearGradient><radialGradient id="glow"><stop stop-color="#c8a9ff" stop-opacity=".26"/><stop offset="1" stop-color="#c8a9ff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="256" cy="256" r="250" fill="#090711"/><circle cx="256" cy="256" r="246" fill="url(#bg)"/><circle cx="256" cy="256" r="232" fill="none" stroke="url(#silver)" stroke-width="5"/><circle cx="256" cy="256" r="220" fill="none" stroke="#e9ddff" stroke-opacity=".38" stroke-width="1.5"/><circle cx="256" cy="256" r="180" fill="url(#glow)"/>
+<path d="M106 110C44 188 62 305 142 362C189 396 248 389 285 360C215 375 145 331 127 260C108 190 139 128 190 94C157 89 128 95 106 110Z" fill="url(#silver)" opacity=".96"/><path d="M111 116C58 190 77 295 145 346" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/>
+<path d="M179 178L196 126L230 158L256 111L282 158L316 126L333 178Z" fill="url(#silver)" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linejoin="round"/><path d="M183 184H329L317 199H195Z" fill="url(#violet)" stroke="#eee5ff" stroke-width="2"/><path d="M196 174L207 142L230 165L256 126L282 165L305 142L316 174Z" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="2"/><circle cx="196" cy="126" r="6" fill="#fff"/><circle cx="256" cy="111" r="7" fill="#fff"/><circle cx="316" cy="126" r="6" fill="#fff"/>
+<path d="M256 215V228M249 221H263" stroke="#fff" stroke-width="2" stroke-linecap="round"/><text x="256" y="330" text-anchor="middle" font-family="Georgia,serif" font-size="154" font-style="italic" font-weight="bold" letter-spacing="-18" fill="url(#silver)" stroke="#fff" stroke-opacity=".18" stroke-width="1">MR</text><path d="M142 354C205 383 307 383 370 354" fill="none" stroke="url(#silver)" stroke-width="2" stroke-opacity=".72"/><text x="256" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="9" fill="#eee7fa">MONRHIA</text><text x="256" y="441" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="5" fill="#c9b8e7">CREATIVE STUDIO</text>
+<g fill="#fff"><path d="M385 164L390 180L406 185L390 190L385 206L380 190L364 185L380 180Z"/><circle cx="355" cy="116" r="3"/><circle cx="130" cy="245" r="3"/><circle cx="365" cy="290" r="2.5"/><circle cx="171" cy="392" r="2.5"/></g><g stroke="#e8dcff" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"><path d="M128 180V202M117 191H139M380 330V350M370 340H390M330 90V106M322 98H338"/></g><path d="M256 22V44M245 33H267M256 468V490M245 479H267" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
 </svg>
