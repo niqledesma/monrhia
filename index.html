@@ -81,6 +81,20 @@ footer{letter-spacing:.08em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
+
+/* Video portfolio */
+.videoGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:42px}
+.videoCard{overflow:hidden;border:1px solid #bda9e733;border-radius:16px;background:linear-gradient(145deg,#282137,#171421);transition:transform .22s ease,border-color .22s ease}
+.videoCard:hover{transform:translateY(-4px);border-color:#c9b5f388}
+.videoFrame{aspect-ratio:16/9;background:#09070d}
+.videoFrame iframe{display:block;width:100%;height:100%;border:0}
+.videoInfo{padding:15px 17px}
+.videoInfo small{font-size:9px;color:var(--blue);letter-spacing:.12em;text-transform:uppercase}
+.videoInfo h3{font:500 17px/1.35 'Playfair Display',Georgia,serif;margin:4px 0 8px}
+.videoInfo a{font-size:11px;color:var(--purple);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:780px){.videoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.videoGrid{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -105,7 +119,17 @@ footer{letter-spacing:.08em}
 <a class="work" data-kind="design" href="https://drive.google.com/file/d/1uXneG0ad1Ry1xdS477Je_uofYbqPhQnV/view" target="_blank" rel="noopener" aria-label="Open graphic design sample 4"><img src="https://drive.google.com/thumbnail?id=1uXneG0ad1Ry1xdS477Je_uofYbqPhQnV&sz=w1200" alt="Graphic design portfolio sample 4" loading="lazy" onerror="this.style.display='none'"><div class="workInfo"><small>Graphic design · Selected work</small><h3>Design sample 04</h3><span class="tag">Open project ↗</span></div></a>
 <a class="work" data-kind="design" href="https://drive.google.com/file/d/1Ww7oyho4t0AyWg7R8gGCecRVhIM8QGsu/view" target="_blank" rel="noopener" aria-label="Open graphic design sample 5"><img src="https://drive.google.com/thumbnail?id=1Ww7oyho4t0AyWg7R8gGCecRVhIM8QGsu&sz=w1200" alt="Graphic design portfolio sample 5" loading="lazy" onerror="this.style.display='none'"><div class="workInfo"><small>Graphic design · Selected work</small><h3>Design sample 05</h3><span class="tag">Open project ↗</span></div></a>
 <a class="work" data-kind="design" href="https://drive.google.com/file/d/17PmSb0DZH2QVJe03dl6k1tdyeIMrXjYZ/view" target="_blank" rel="noopener" aria-label="Open graphic design sample 6"><img src="https://drive.google.com/thumbnail?id=17PmSb0DZH2QVJe03dl6k1tdyeIMrXjYZ&sz=w1200" alt="Graphic design portfolio sample 6" loading="lazy" onerror="this.style.display='none'"><div class="workInfo"><small>Graphic design · Selected work</small><h3>Design sample 06</h3><span class="tag">Open project ↗</span></div></a>
-</div><p class="hint">Select any project to open the full-size original. Video editing samples can be added to this gallery later.</p></div></section>
+</div><p class="hint">Select any graphic design project to open the full-size original.</p>
+<div class="head" style="margin-top:58px"><div><div class="eyebrow">Motion & storytelling</div><h2>Video editing<br>showcase.</h2></div><p>A selection of edited videos, from pacing and storytelling to visual details. Play each sample below.</p></div>
+<div class="videoGrid">
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/14lNGYLmcbb9444COfoec2PqbfBEGFfFC/preview" title="Video sample 01" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 01</h3><a href="https://drive.google.com/file/d/14lNGYLmcbb9444COfoec2PqbfBEGFfFC/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/1ZO8P-kD8L02SkcqyTuI863YHH0Oe-G1G/preview" title="Video sample 02" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 02</h3><a href="https://drive.google.com/file/d/1ZO8P-kD8L02SkcqyTuI863YHH0Oe-G1G/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/1Ds32fwmhv07cMCPrKlj5WnI48BJHFvoc/preview" title="Video sample 03" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 03</h3><a href="https://drive.google.com/file/d/1Ds32fwmhv07cMCPrKlj5WnI48BJHFvoc/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/1CFpGK_Sg3CWWgODt-lQobIJbgD_EtV7v/preview" title="Video sample 04" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 04</h3><a href="https://drive.google.com/file/d/1CFpGK_Sg3CWWgODt-lQobIJbgD_EtV7v/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/19KDQudR7M4YQHdLpvUzGHyw1QtTvudWK/preview" title="Video sample 05" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 05</h3><a href="https://drive.google.com/file/d/19KDQudR7M4YQHdLpvUzGHyw1QtTvudWK/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+<article class="videoCard"><div class="videoFrame"><iframe src="https://drive.google.com/file/d/1rcMnot4cDaifgN_-EOJKqYCQdFsIGvfK/preview" title="Video sample 06" loading="lazy" allow="autoplay" allowfullscreen></iframe></div><div class="videoInfo"><small>Video editing · Selected work</small><h3>Video sample 06</h3><a href="https://drive.google.com/file/d/1rcMnot4cDaifgN_-EOJKqYCQdFsIGvfK/view" target="_blank" rel="noopener">Open video in Drive ↗</a></div></article>
+</div>
+</div></section>
 <section id="about"><div class="wrap aboutGrid"><div class="monogram"><svg viewBox="0 0 200 200" role="img" aria-label="Gracefully joined M and R monogram with a clearly visible crescent moon and crown">
 <path d="M34 137 A77 77 0 1 1 54 166" fill="none" stroke="#d5c4f5" stroke-width="3" stroke-linecap="round"/>
 <path d="M43 151 V67 L94 124 L145 67 V151" fill="none" stroke="#f0eafa" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
