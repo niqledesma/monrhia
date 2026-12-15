@@ -333,6 +333,36 @@ body:after{
 @media(prefers-reduced-motion:reduce){.cosmic-overlay,.cosmic-overlay:after{animation:none}}
 @media(max-width:760px){.cosmic-overlay{background-size:min(100%,620px) 560px;opacity:.36}}
 
+
+/* Final balance: celestial details stay behind the portfolio content. */
+body:before{
+ opacity:.07!important;
+ background-size:420px 390px!important;
+ filter:blur(.15px) drop-shadow(0 0 3px rgba(145,170,255,.16))!important;
+}
+.cosmic-overlay{
+ opacity:.11!important;
+ background-size:440px 390px!important;
+ filter:drop-shadow(0 0 4px rgba(135,165,255,.22));
+ animation:quiet-cosmic-glimmer 5s ease-in-out infinite alternate!important;
+}
+.cosmic-overlay:after{
+ opacity:.16!important;
+ background-size:520px 470px,680px 590px,760px 650px,580px 510px,700px 620px,820px 720px!important;
+ animation:quiet-cosmic-glimmer 5s ease-in-out infinite alternate!important;
+}
+@keyframes quiet-cosmic-glimmer{
+ from{opacity:.07;filter:drop-shadow(0 0 2px rgba(140,170,255,.12))}
+ to{opacity:.16;filter:drop-shadow(0 0 6px rgba(155,185,255,.32))}
+}
+@media(max-width:760px){
+ body:before{opacity:.055!important;background-size:340px 320px!important}
+ .cosmic-overlay{opacity:.075!important;background-size:350px 320px!important}
+ .cosmic-overlay:after{opacity:.11!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .cosmic-overlay,.cosmic-overlay:after{animation:none!important}
+}
 </style>
 </head>
 <body><div class="cosmic-overlay" aria-hidden="true"></div><div class="topline"></div>
