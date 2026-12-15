@@ -290,6 +290,105 @@ footer{background:#0a0910;border-color:#ffffff18;letter-spacing:.05em}
 .videoDialogFrame{aspect-ratio:16/9;background:#05040a;border-radius:9px;overflow:hidden}
 .videoDialogFrame iframe{width:100%;height:100%;border:0;display:block}
 .videoDialogNote{margin:10px 2px 0;color:#aaa2b8;font-size:10px}
+
+/* MONRHIA 2026 — bolder art-directed homepage */
+:root{--bg:#0b0b14;--panel:#171525;--panel2:#211a31;--purple:#d5b9ff;--blue:#8fc8ff;--muted:#c2bbd2;--line:#ffffff24}
+body{background:#0b0b14}
+header{background:rgba(11,11,20,.94);border-bottom:1px solid #ffffff18}
+nav{height:76px}
+.brand{position:static;transform:none;margin-right:auto}
+.brandMark{width:43px;height:43px}
+.logo{font:800 16px/1 'DM Sans',sans-serif;letter-spacing:.19em}
+.logo small{font-size:8px;letter-spacing:.25em}
+.links{margin:0 auto;gap:clamp(12px,1.6vw,22px)}
+.links a{font-size:11px;font-weight:650}
+.cta{margin-left:20px;background:linear-gradient(110deg,#dfc5ff,#a9d4ff);box-shadow:0 8px 30px #9c7bd833}
+.hero{padding:64px 0 72px;min-height:560px;display:flex;align-items:center;background:radial-gradient(ellipse at 76% 44%,#6d4cae38,transparent 38%),radial-gradient(ellipse at 14% 5%,#28558b24,transparent 36%),#0b0b14}
+.heroGrid{width:100%;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;justify-items:stretch;text-align:left}
+.heroGrid>div:first-child{max-width:650px}
+.hero .eyebrow{display:inline-flex;padding:8px 13px;border:1px solid #b99bea55;border-radius:999px;background:#a98bd91a;color:#d4c0ff;font-size:9px;letter-spacing:.17em}
+h1{font-size:clamp(54px,7.6vw,94px);line-height:.99;letter-spacing:-.065em;margin:24px 0}
+h1 em{background:linear-gradient(105deg,#e2caff,#a9d5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:500px;color:#c9c4d6;font-size:15px;line-height:1.9}
+.actions{margin-top:30px}
+.btn{padding:14px 22px;font-size:12px}
+.primary{background:linear-gradient(110deg,#e0c8ff,#a9d5ff);box-shadow:0 9px 30px #9676cb33}
+.secondary{border:1px solid #cdb8f766;background:#ffffff08}
+.note{font-size:9px;letter-spacing:.18em;color:#a8a1bb}
+.art{height:auto;min-height:390px;margin:0;max-width:none!important}
+.heroLogoFrame{width:min(100%,390px);background:radial-gradient(circle at 50% 50%,#a789e32b,transparent 65%);border:1px solid #d2b8ff36;box-shadow:0 0 0 16px #c5a4ff08,0 0 0 38px #c5a4ff05,0 35px 100px #0008}
+.heroLogoImage{width:78%;height:78%;filter:drop-shadow(0 14px 35px #0009)}
+.float{right:0;bottom:7%;background:#171426ed;border:1px solid #c7a9f955;box-shadow:0 20px 55px #0008}
+section{padding:86px 0}
+#services{background:linear-gradient(180deg,#0d0d17,#11101d)}
+.head{margin-bottom:38px}
+.head h2{font-size:clamp(38px,4.5vw,58px);letter-spacing:-.045em}
+.head p{max-width:390px;font-size:13px}
+.service{position:relative;overflow:hidden;padding:34px;border-radius:22px;background:linear-gradient(135deg,#211a32,#151421);border:1px solid #c4a4ff30;box-shadow:0 20px 60px #0003}
+.service:after{content:"";position:absolute;width:180px;height:180px;right:-80px;top:-90px;border-radius:50%;background:#a889e51b;filter:blur(2px)}
+.service:nth-child(2){background:linear-gradient(135deg,#17263a,#151421);border-color:#8fc8ff38}
+.service h3{font-size:31px}
+.service p{max-width:460px;color:#c5bfd2}
+.tag{padding:6px 11px;border-color:#ffffff25;background:#ffffff08}
+.portfolio{background:linear-gradient(180deg,#171323,#100f1b);border-block:1px solid #ffffff16}
+#portfolio .head{align-items:end}
+#portfolio .head h2{font-size:clamp(40px,5vw,62px)}
+.filters{margin:24px 0 26px}
+.filter{padding:10px 17px;border-color:#ffffff28;background:#ffffff07}
+.filter.active{background:linear-gradient(110deg,#dfc5ff,#a9d4ff);color:#171323}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.work{min-height:340px;border-radius:18px;border:1px solid #ffffff22;box-shadow:0 15px 40px #0003}
+.work:nth-child(1){grid-row:span 1}
+.workInfo{padding:22px}
+.workInfo h3{font:500 21px 'Playfair Display',Georgia,serif}
+.workInfo small{font-size:9px;letter-spacing:.16em}
+.videoGrid{gap:18px}
+.videoCard{border-radius:18px;background:#191625}
+.videoInfo{padding:18px}
+#about{background:radial-gradient(ellipse at 20% 50%,#56417d22,transparent 40%),#0d0c16}
+.monogram{border-radius:24px;border:1px solid #c5a4ff44;background:radial-gradient(circle,#7655a533,transparent 65%),#151321}
+.about h2,.contact h2{font-size:clamp(40px,5vw,58px)}
+.contact{background:radial-gradient(ellipse at 85% 0%,#366ba52a,transparent 42%),linear-gradient(125deg,#21172f,#11101b 72%)}
+form{border-color:#c3a5ef3b;background:#11101bcc}
+footer{background:#090911;border-color:#ffffff18}
+@media(max-width:980px){
+ nav{height:70px}
+ .brand{position:static;transform:none}
+ .links{display:none;position:absolute;top:70px;left:0;right:0;margin:0;padding:16px 22px 22px;background:#11101bee;border-bottom:1px solid #ffffff22;flex-direction:column;align-items:stretch;gap:0}
+ .links.open{display:flex}
+ .links a{padding:12px 0;font-size:13px;border-bottom:1px solid #ffffff0e}
+ .menu{display:block;margin-left:auto;border-radius:999px;padding:10px 15px}
+ .cta{display:none}
+ .hero{min-height:0;padding:58px 0}
+ .heroGrid{grid-template-columns:1fr;gap:8px;text-align:center}
+ .heroGrid>div:first-child{margin:auto}
+ .heroGrid .eyebrow{justify-content:center}
+ .heroGrid .lead{margin-inline:auto}
+ .heroGrid .actions{justify-content:center}
+ .heroGrid .note{margin-inline:auto}
+ .art{min-height:300px}
+ .heroLogoFrame{width:min(72vw,310px)}
+ .float{right:5%;bottom:0}
+}
+@media(max-width:620px){
+ section{padding:64px 0}
+ .wrap{width:calc(100% - 34px)}
+ h1{font-size:clamp(48px,13vw,68px)}
+ .hero{padding:48px 0 54px}
+ .lead{font-size:13px}
+ .art{min-height:250px}
+ .heroLogoFrame{width:min(66vw,245px)}
+ .float{font-size:10px;padding:10px 13px;right:0;bottom:-3px}
+ .head{display:block}
+ .head p{margin-top:14px}
+ .services,.grid,.steps,.videoGrid{grid-template-columns:1fr}
+ .service{padding:25px}
+ .work{min-height:290px}
+ .workInfo h3{font-size:20px}
+ .aboutGrid,.contactGrid{grid-template-columns:1fr;gap:25px}
+ .monogram{min-height:230px}
+}
+
 </style>
 <link rel="stylesheet" href="assets/monrhia.css?v=1">
 </head>
