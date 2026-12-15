@@ -1,7 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
-<title id="title">MONRHIA monogram</title><desc id="desc">An elegant intertwined M and R lettermark sharing one vertical stroke.</desc>
-<defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3d6fb"/><stop offset=".48" stop-color="#bba4ed"/><stop offset="1" stop-color="#91b6ee"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#bca8eb" stop-opacity=".13"/><stop offset="1" stop-color="#bca8eb" stop-opacity="0"/></radialGradient></defs>
-<circle cx="90" cy="90" r="78" fill="url(#halo)"/><circle cx="90" cy="90" r="72" fill="none" stroke="url(#metal)" stroke-opacity=".36" stroke-width="1.2"/>
-<path d="M35 128V49L72 99L109 49V128M109 49H125C145 49 145 82 125 82H109L145 128" fill="none" stroke="url(#metal)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M25 90H18M162 90H155" stroke="url(#metal)" stroke-opacity=".35" stroke-width="1"/>
+<title id="title">MONRHIA crescent moon and crown monogram</title>
+<desc id="desc">A refined lavender crescent moon frames an intertwined M and R, with a small blue crown above the monogram.</desc>
+<defs>
+  <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5d8ff"/><stop offset="1" stop-color="#b89be9"/></linearGradient>
+  <linearGradient id="letters" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4edff"/><stop offset=".55" stop-color="#cbb8f4"/><stop offset="1" stop-color="#91b6ee"/></linearGradient>
+  <linearGradient id="crown" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c6ddff"/><stop offset="1" stop-color="#91b6ee"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#bca8eb" stop-opacity=".16"/><stop offset="1" stop-color="#bca8eb" stop-opacity="0"/></radialGradient>
+</defs>
+<circle cx="90" cy="90" r="82" fill="url(#halo)"/>
+<circle cx="90" cy="90" r="77" fill="none" stroke="url(#letters)" stroke-opacity=".22" stroke-width="1"/>
+<!-- Crescent moon -->
+<path d="M55 25C25 42 14 77 25 108C36 139 68 157 99 150C68 146 45 123 40 94C35 65 46 40 70 25C65 24 60 24 55 25Z" fill="url(#moon)"/>
+<!-- Crown -->
+<path d="M66 54L72 35L88 47L103 35L110 54L66 54Z" fill="url(#crown)" fill-opacity=".95"/>
+<path d="M66 58H110L106 64H70L66 58Z" fill="url(#crown)"/>
+<circle cx="72" cy="34" r="3" fill="#e9e2ff"/><circle cx="88" cy="46" r="3" fill="#e9e2ff"/><circle cx="103" cy="34" r="3" fill="#e9e2ff"/>
+<!-- Intertwined M and R -->
+<path d="M43 132V72L76 112L109 72V132M109 72H124C144 72 144 101 124 101H109L143 132" fill="none" stroke="url(#letters)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 90H22M158 90H152" stroke="url(#letters)" stroke-opacity=".35" stroke-width="1"/>
 </svg>
