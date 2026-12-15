@@ -264,6 +264,29 @@ section{background-color:transparent!important}
 header{background:rgba(8,11,27,.88)!important}
 @media(max-width:760px){body{background-attachment:scroll!important}}
 
+
+/* Celestial artwork layer: fine starbursts, constellation paths and a soft nebula veil. */
+body:before{
+ content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.9;
+ background-image:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 1200'%3E%3Cg fill='none' stroke='%23b9b5ff' stroke-opacity='.25' stroke-width='1'%3E%3Cpath d='M75 180L132 126 188 169 244 105M610 245L676 192 738 230 810 160M110 790L178 735 240 772 298 700M590 960L650 900 720 930 790 850'/%3E%3C/g%3E%3Cg fill='%23e8e4ff'%3E%3Cpath d='M132 108l4 14 14 4-14 4-4 14-4-14-14-4 14-4zM244 87l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM676 174l4 14 14 4-14 4-4 14-4-14-14-4 14-4zM810 142l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM178 717l4 14 14 4-14 4-4 14-4-14-14-4 14-4zM298 682l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM650 882l4 14 14 4-14 4-4 14-4-14-14-4 14-4zM790 832l3 10 10 3-10 3-3 10-3-10-10-3 10-3z'/%3E%3C/g%3E%3Cg fill='%23a9c9ff' fill-opacity='.85'%3E%3Ccircle cx='75' cy='180' r='2'/%3E%3Ccircle cx='188' cy='169' r='2'/%3E%3Ccircle cx='610' cy='245' r='2'/%3E%3Ccircle cx='738' cy='230' r='2'/%3E%3Ccircle cx='110' cy='790' r='2'/%3E%3Ccircle cx='240' cy='772' r='2'/%3E%3Ccircle cx='590' cy='960' r='2'/%3E%3Ccircle cx='720' cy='930' r='2'/%3E%3C/g%3E%3C/svg%3E"),
+  radial-gradient(ellipse 42% 25% at 8% 18%,rgba(120,91,222,.24),transparent 100%),
+  radial-gradient(ellipse 36% 32% at 92% 38%,rgba(57,126,211,.22),transparent 100%),
+  radial-gradient(ellipse 48% 28% at 45% 83%,rgba(130,75,190,.19),transparent 100%);
+ background-size: min(100%,900px) 1200px,auto,auto,auto;
+ background-repeat:repeat-y,no-repeat,no-repeat,no-repeat;
+ background-position:center top,left top,right center,center bottom;
+ mix-blend-mode:screen;
+}
+body:after{
+ content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;
+ background:radial-gradient(ellipse at 50% 50%,transparent 30%,rgba(4,7,20,.42) 100%);
+}
+body>.topline,body>header,body>main,body>footer{position:relative;z-index:1}
+@media(max-width:760px){
+ body:before{background-size:100% 1050px,auto,auto,auto;opacity:.82}
+}
+
 </style>
 </head>
 <body><div class="topline"></div>
