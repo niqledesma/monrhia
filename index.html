@@ -210,7 +210,16 @@ html{scroll-behavior:auto}
 const menu=document.getElementById('menu'),links=document.getElementById('links');
 menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
-document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.work,.videoCard').forEach(card=>card.classList.toggle('hide',btn.dataset.filter!=='all'&&card.dataset.kind!==btn.dataset.filter));}));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+ btn.classList.add('active');
+ const selected=btn.dataset.filter;
+ document.querySelectorAll('.work,.videoCard').forEach(card=>{
+   card.classList.toggle('hide',selected!=='all'&&card.dataset.kind!==selected);
+ });
+ const target=selected==='video'?document.querySelector('.videoIntro'):selected==='design'?document.querySelector('.workGrid'):document.querySelector('.workSection');
+ if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+}));
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nService: '+d.get('service')+'\nBudget: '+d.get('budget')+'\nPreferred deadline: '+d.get('deadline')+'\n\nProject details:\n'+d.get('details'));location.href='mailto:oterotrishamonique@gmail.com?subject='+encodeURIComponent('Project inquiry — MONRHIA')+'&body='+body;});
 </script></body></html>
