@@ -135,6 +135,38 @@ html{scroll-behavior:auto}
  .heroBrandVisual img{width:min(78%,270px)}
  .workGrid{grid-template-columns:1fr;gap:15px}
 }
+
+/* Layout correction: keep the approved emblem in the hero and keep every portfolio tile aligned. */
+.heroGrid{grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:clamp(28px,5vw,72px);align-items:center}
+.heroBrandVisual{width:100%;min-width:0;min-height:0;aspect-ratio:1/1;display:grid;place-items:center;overflow:visible}
+.heroBrandVisual img{display:block;width:min(100%,440px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:50%;margin-inline:auto}
+.brand img{width:46px;height:46px;flex:0 0 46px;object-fit:contain}
+.workGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.work,.work:nth-child(1),.work:nth-child(2),.work:nth-child(4),.work:nth-child(5){grid-column:auto;min-width:0;min-height:0;aspect-ratio:4/5;overflow:hidden}
+.work img{width:100%;height:100%;object-fit:contain;object-position:center;background:#0d0b15}
+.workInfo{left:0;right:0;bottom:0;padding:16px}
+@media(max-width:980px){
+ .heroGrid{grid-template-columns:minmax(0,1fr) minmax(260px,.82fr);gap:24px}
+ .heroBrandVisual{min-height:0}
+ .heroBrandVisual img{width:100%;max-width:360px}
+ .workGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+}
+@media(max-width:760px){
+ .heroGrid{grid-template-columns:minmax(0,1fr);gap:24px}
+ .heroBrandVisual{width:min(100%,390px);aspect-ratio:1/1;margin:0 auto;min-height:0}
+ .heroBrandVisual img{width:min(88%,340px);max-width:none}
+ .workGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .work,.work:nth-child(1),.work:nth-child(2),.work:nth-child(4),.work:nth-child(5){grid-column:auto!important;aspect-ratio:4/5;min-height:0}
+ .workInfo{padding:12px}
+ .workInfo h3{font-size:clamp(15px,4vw,20px)}
+ .workInfo small{font-size:7px}
+ .workInfo span{font-size:8px}
+}
+@media(max-width:380px){
+ .workGrid{grid-template-columns:1fr;gap:15px}
+ .work,.work:nth-child(1),.work:nth-child(2),.work:nth-child(4),.work:nth-child(5){aspect-ratio:5/4}
+}
+
 </style>
 </head>
 <body><div class="topline"></div>
