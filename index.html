@@ -390,6 +390,43 @@ body:before{
 @media(prefers-reduced-motion:reduce){
  .cosmic-overlay,.cosmic-overlay:after{animation:none!important}
 }
+
+/* Final mobile polish: a smaller opening and cleaner project browsing. */
+@media(max-width:760px){
+ .hero{padding:32px 0 26px}
+ .heroGrid{gap:12px}
+ .hero h1{font-size:clamp(43px,10vw,62px);margin:14px 0 12px}
+ .heroText{font-size:12px;line-height:1.75}
+ .heroActions{margin-top:17px}
+ .heroFoot{margin-top:14px}
+ .heroBrandVisual{min-height:0!important;aspect-ratio:1/1;width:min(100%,260px)!important;margin:0 auto}
+ .heroBrandVisual img{width:min(100%,235px)!important}
+ section{padding:58px 0}
+ .serviceLinks a,.filters .filter{min-height:38px;display:inline-flex;align-items:center}
+ .workGrid{gap:12px}
+ .workInfo{padding:13px}
+ .workInfo h3{font-size:18px}
+ .videoGrid{gap:13px}
+ .videoInfo{padding:13px}
+ .portfolioLink{font-size:16px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 28px)}
+ .hero{padding:26px 0 22px}
+ .hero h1{font-size:clamp(40px,10.5vw,54px)}
+ .heroBrandVisual{width:min(100%,215px)!important}
+ .heroBrandVisual img{width:min(100%,200px)!important}
+ .sectionTop h2{font-size:36px}
+ .workGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .work,.work:nth-child(1),.work:nth-child(2),.work:nth-child(4),.work:nth-child(5){aspect-ratio:4/5;min-height:0}
+ .workInfo h3{font-size:16px}
+ .workInfo small{font-size:7px}
+ .videoGrid{grid-template-columns:1fr}
+ .videoPoster{min-height:170px}
+ .service h3{font-size:27px}
+ .serviceLinks{gap:7px}
+ .serviceLinks a{font-size:8px;padding:7px 9px}
+}
 </style>
 </head>
 <body><div class="cosmic-overlay" aria-hidden="true"></div><div class="topline"></div>
@@ -405,8 +442,8 @@ body:before{
  </div></section>
 <div class="marquee"><div class="wrap marqueeInner"><span>Thoughtful by design</span><span>✳</span><span>Made to move</span><span>✳</span><span>Built around your story</span><span>✳</span><span>MONRHIA Creative Studio</span></div></div>
 <section id="services"><div class="wrap"><div class="sectionTop"><div><div class="sectionIndex">01 / WHAT WE DO</div><h2>Creative, in<br>two dimensions.</h2></div><p>From the first impression to the final frame, every piece of work should have a reason to exist—and a point of view worth noticing.</p></div>
-<div class="services"><article class="service"><div class="serviceNo">01 — THE STILL</div><h3>Graphic design</h3><p>Visual identities and communication pieces that give your message structure, character, and clarity.</p><div class="serviceLinks"><a href="posters.html">Posters ↗</a><a href="social-media-design.html">Social media ↗</a><a href="infographics.html">Infographics ↗</a><a href="brochures.html">Brochures ↗</a><a href="logos.html">Logo design ↗</a></div></article>
-<article class="service"><div class="serviceNo">02 — THE MOVING IMAGE</div><h3>Video editing</h3><p>Purposeful pacing, considered details, and engaging edits that turn raw footage into a story people want to follow.</p><div class="serviceLinks"><a href="video-editing.html">Reels & Shorts ↗</a><a href="video-editing.html">Promotional videos ↗</a><a href="video-editing.html">YouTube edits ↗</a><a href="video-editing.html">Subtitles ↗</a></div></article></div>
+<div class="services"><article class="service"><div class="serviceNo">01 — THE STILL</div><h3>Graphic design</h3><p>Visual identities and communication pieces that give your message structure, character, and clarity.</p><div class="serviceLinks"><a href="graphic-design.html#project-01">Posters ↗</a><a href="graphic-design.html#project-05">Social media ↗</a><a href="graphic-design.html#project-06">Infographics ↗</a><a href="graphic-design.html#project-02">Brochures ↗</a><a href="graphic-design.html#project-05">Logo design ↗</a></div></article>
+<article class="service"><div class="serviceNo">02 — THE MOVING IMAGE</div><h3>Video editing</h3><p>Purposeful pacing, considered details, and engaging edits that turn raw footage into a story people want to follow.</p><div class="serviceLinks"><a href="video-editing.html">Reels & Shorts ↗</a><a href="video-editing.html#video-07">Promotional videos ↗</a><a href="video-editing.html#video-05">YouTube edits ↗</a><a href="video-editing.html#video-02">Subtitles ↗</a></div></article></div>
 </div></section>
 <section class="workSection" id="portfolio"><div class="wrap"><div class="sectionTop"><div><div class="sectionIndex">02 / SELECTED WORK</div><h2>A visual point<br>of view.</h2></div><p>A selection of design projects and moving-image work. Explore the individual studies or open the complete portfolio collection.</p></div>
 <div class="filters"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="design">Graphic design</button><button class="filter" data-filter="video">Video editing</button></div>
@@ -422,7 +459,7 @@ body:before{
 <div class="videoIntro"><div class="sectionTop"><div><div class="sectionIndex">03 / MOTION STUDIES</div><h2>Stories in<br>every frame.</h2></div><p>A look at selected video edits, from short-form content to longer visual stories.</p></div>
 <div class="videoGrid">
 <article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/14lNGYLmcbb9444COfoec2PqbfBEGFfFC/view" target="_blank" rel="noopener" aria-label="Watch video sample 01"><img src="https://drive.google.com/thumbnail?id=14lNGYLmcbb9444COfoec2PqbfBEGFfFC&sz=w1000" alt="Video editing sample 01" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 01</small><h3>Video sample 01</h3><a href="https://drive.google.com/file/d/14lNGYLmcbb9444COfoec2PqbfBEGFfFC/view" target="_blank" rel="noopener">Watch project ↗</a></div></article><article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/1ZO8P-kD8L02SkcqyTuI863YHH0Oe-G1G/view" target="_blank" rel="noopener" aria-label="Watch video sample 02"><img src="https://drive.google.com/thumbnail?id=1ZO8P-kD8L02SkcqyTuI863YHH0Oe-G1G&sz=w1000" alt="Video editing sample 02" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 02</small><h3>Video sample 02</h3><a href="https://drive.google.com/file/d/1ZO8P-kD8L02SkcqyTuI863YHH0Oe-G1G/view" target="_blank" rel="noopener">Watch project ↗</a></div></article><article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/1Ds32fwmhv07cMCPrKlj5WnI48BJHFvoc/view" target="_blank" rel="noopener" aria-label="Watch video sample 03"><img src="https://drive.google.com/thumbnail?id=1Ds32fwmhv07cMCPrKlj5WnI48BJHFvoc&sz=w1000" alt="Video editing sample 03" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 03</small><h3>Video sample 03</h3><a href="https://drive.google.com/file/d/1Ds32fwmhv07cMCPrKlj5WnI48BJHFvoc/view" target="_blank" rel="noopener">Watch project ↗</a></div></article><article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/1CFpGK_Sg3CWWgODt-lQobIJbgD_EtV7v/view" target="_blank" rel="noopener" aria-label="Watch video sample 04"><img src="https://drive.google.com/thumbnail?id=1CFpGK_Sg3CWWgODt-lQobIJbgD_EtV7v&sz=w1000" alt="Video editing sample 04" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 04</small><h3>Video sample 04</h3><a href="https://drive.google.com/file/d/1CFpGK_Sg3CWWgODt-lQobIJbgD_EtV7v/view" target="_blank" rel="noopener">Watch project ↗</a></div></article><article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/19KDQudR7M4YQHdLpvUzGHyw1QtTvudWK/view" target="_blank" rel="noopener" aria-label="Watch video sample 05"><img src="https://drive.google.com/thumbnail?id=19KDQudR7M4YQHdLpvUzGHyw1QtTvudWK&sz=w1000" alt="Video editing sample 05" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 05</small><h3>Video sample 05</h3><a href="https://drive.google.com/file/d/19KDQudR7M4YQHdLpvUzGHyw1QtTvudWK/view" target="_blank" rel="noopener">Watch project ↗</a></div></article><article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/1rcMnot4cDaifgN_-EOJKqYCQdFsIGvfK/view" target="_blank" rel="noopener" aria-label="Watch video sample 06"><img src="https://drive.google.com/thumbnail?id=1rcMnot4cDaifgN_-EOJKqYCQdFsIGvfK&sz=w1000" alt="Video editing sample 06" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Motion study / 06</small><h3>Video sample 06</h3><a href="https://drive.google.com/file/d/1rcMnot4cDaifgN_-EOJKqYCQdFsIGvfK/view" target="_blank" rel="noopener">Watch project ↗</a></div></article>
-</div></div></div></section>
+<article class="videoCard" data-kind="video"><a class="videoPoster" href="https://drive.google.com/file/d/16nCuZ8qfJlGFzNSOQXYqfYvswa70UE3r/view" target="_blank" rel="noopener" aria-label="Watch wedding highlight"><img src="https://drive.google.com/thumbnail?id=16nCuZ8qfJlGFzNSOQXYqfYvswa70UE3r&sz=w1000" alt="Wedding highlight video editing sample" loading="lazy"><span class="play">▶</span></a><div class="videoInfo"><small>Wedding edit / Short-form</small><h3>Wedding Highlight</h3><a href="video-editing.html#video-07">View project ↗</a></div></article></div></div></div></section>
 <section id="about"><div class="wrap about"><div class="aboutVisual"><img src="assets/monrhia-logo-circle.png?v=1" alt="MONRHIA emblem"><small>MONRHIA / Independent creative studio</small></div><div class="aboutCopy"><div class="sectionIndex">04 / THE STUDIO</div><h2>Independent by nature.<br><em>Intentional by design.</em></h2><p>MONRHIA is an independent creative studio bringing graphic design and video editing under one visual point of view. The work is grounded in curiosity, thoughtful details, clear communication, and the belief that good creative work should feel as considered as it looks.</p><p>Whether it begins with a complete brief or a rough idea, each project is approached with care—from understanding the goal to refining the final details.</p><div class="principles"><div class="principle"><b>01 / Discover</b><span>Understand the idea.</span></div><div class="principle"><b>02 / Create</b><span>Shape the direction.</span></div><div class="principle"><b>03 / Refine</b><span>Polish every detail.</span></div></div></div></div></section>
 <section class="contactSection" id="contact"><div class="wrap contactGrid"><div class="contactCopy"><div class="sectionIndex">05 / LET'S WORK TOGETHER</div><h2>Have an idea?<br><em>Let's give it form.</em></h2><p>Tell us a little about what you're creating, what you need, and when you need it. We'll take it from there.</p><a class="email" href="mailto:oterotrishamonique@gmail.com">oterotrishamonique@gmail.com ↗</a></div>
 <form id="form"><div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="How should we address you?" required></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div><div class="field"><label for="service">Service</label><select id="service" name="service" required><option value="">Choose a service</option><option>Graphic design</option><option>Video editing</option><option>Both / Not sure yet</option></select></div><div class="field"><label for="budget">Estimated budget (optional)</label><input id="budget" name="budget" placeholder="e.g. ₱500–₱1,000"></div><div class="field"><label for="deadline">Preferred deadline (optional)</label><input id="deadline" name="deadline" type="date"></div><div class="field"><label for="details">Tell us about your project</label><textarea id="details" name="details" placeholder="A few details about your idea, requirements, or references..." required></textarea></div><button class="button primary" type="submit" style="width:100%;cursor:pointer">Prepare project inquiry ↗</button><p class="formHelp" id="help">This form prepares an email draft for you to review and send. It does not submit your information to a website database.</p></form>
